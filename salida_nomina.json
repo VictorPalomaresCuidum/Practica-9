@@ -1,0 +1,93 @@
+{
+  "documento": {
+    "tipo": "nomina",
+    "idioma": null,
+    "moneda": null
+  },
+  "empresa": {
+    "nombre": "AMIANO ORMAZABAL, FERMÍN",
+    "cif": "20116557487",
+    "ccc": null,
+    "direccion": "DONOSTI 1, Donostia - San Sebastián",
+    "centro_trabajo": null
+  },
+  "trabajador": {
+    "nombre_completo": "TOCAGÓN HINOJOSA, JHONY FRANCO",
+    "dni_nie": null,
+    "naf": "201044123630",
+    "categoria_grupo_profesional": "SIN CATEGORÍA",
+    "grupo_cotizacion": "200",
+    "antiguedad": "31/05/2025",
+    "tipo_contrato": null,
+    "jornada": "JORNADA PARCIAL: 85,00 %",
+    "puesto_trabajo": "AYUDANTE DOMICILIARIA"
+  },
+  "periodo_liquidacion": {
+    "fecha_inicio": "01/02/2026",
+    "fecha_fin": "28/02/2026",
+    "dias_liquidacion": 30,
+    "fecha_pago": null
+  },
+  "devengos": {
+    "lineas": [
+      {
+        "concepto": "SALARIO BASE",
+        "cantidad": 30.0,
+        "precio_unidad": null,
+        "importe": 34.595,
+        "tipo": "salarial"
+      },
+      {
+        "concepto": "PAGA DE VERANO PRORRATEADA",
+        "cantidad": null,
+        "precio_unidad": null,
+        "importe": 5.765817297,
+        "tipo": "salarial"
+      }
+    ],
+    "total_devengado": 1.12242
+  },
+  "deducciones": {
+    "lineas": [
+      {
+        "concepto": "APORTACIÓN DE LA EMPRESA",
+        "base": 1.21082,
+        "porcentaje": null,
+        "importe": 88.4
+      },
+      {
+        "concepto": "APORTACIÓN DEL TRABAJADOR/A",
+        "base": 1.21082,
+        "porcentaje": null,
+        "importe": 88.4
+      }
+    ],
+    "total_deducciones": 88.4
+  },
+  "bases": {
+    "base_contingencias_comunes": 1.3812,
+    "base_contingencias_profesionales": null,
+    "base_desempleo": null,
+    "base_irpf": null,
+    "base_horas_extra": null
+  },
+  "totales": {
+    "liquido_a_percibir": 1.12242,
+    "coste_total_empresa": null
+  },
+  "otros_datos": {
+    "pagas_extra_prorrateadas": null,
+    "iban": null,
+    "forma_pago": null,
+    "observaciones": null
+  },
+  "campos_no_clasificados": {
+    "texto": [
+      "Nº Seg. Social: 0000001069",
+      "NIF: 0001",
+      "Total Deducciones: 1210.82",
+      "Total Devengado: 1122.42",
+      "Fecha de firma: 28 de Febrero de 2026"
+    ]
+  }
+}

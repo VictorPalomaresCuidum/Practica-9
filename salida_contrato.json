@@ -1,0 +1,75 @@
+{
+  "datos_empresa": {
+    "cif_nif": "151296935M",
+    "nombre_representante": "FERMIN AMIANO ORMAZABAL",
+    "nombre_empresa": "MARIA CASCO CASTIÑEIRA",
+    "domicilio_social": "C. POLIGONO OLIBET 1 P12 B",
+    "pais": "ESPAÑA",
+    "municipio": "RENTERIA",
+    "codigo_postal": "20067"
+  },
+  "datos_cuenta_cotizacion": {
+    "regimen": "0138",
+    "codigo_cuenta_cotizacion": "2016159742",
+    "actividad_economica": "EMPLEADOR DE HOGAR"
+  },
+  "datos_centro_trabajo": {
+    "pais": "ESPAÑA",
+    "municipio": "RENTERIA"
+  },
+  "datos_trabajadora": {
+    "dni_nif": "7303262515",
+    "fecha_nacimiento": "14/04/2000",
+    "numero_afiliacion_seguridad_social": "201044123630",
+    "nacionalidad": "ESPAÑA",
+    "municipio_domicilio": "OIARTZUN",
+    "pais_domicilio": "ESPAÑA"
+  },
+  "declaracion": {
+    "asistencia_legal": null,
+    "nif_nie": "151296935M",
+    "calidad": null
+  },
+  "clausulas": {
+    "primera": {
+      "servicios": "AYUDA DOMICILIARIA",
+      "grupo_profesional": "AYUDA DOMICILIARIA"
+    },
+    "segunda": {
+      "tipo_trabajo": null,
+      "actividad_dentro": null,
+      "jornada_estimada": null,
+      "horas": null,
+      "distribucion_horaria": null
+    },
+    "tercera": {
+      "jornada_trabajo": {
+        "tipo": null,
+        "horas_semanales": null,
+        "prestadas_de": null
+      }
+    },
+    "cuarta": {
+      "duracion_contrato": "INDEFINIDA",
+      "fecha_inicio": "31/05/2025",
+      "periodo_prueba": "2 MESES"
+    },
+    "quinta": {
+      "retribucion_total": "1173.85",
+      "euros_brutos": "mensuales"
+    },
+    "sexta": {
+      "duracion_vacaciones": "30 DÍAS NATURALES"
+    },
+    "septima": {
+      "no_previsiones": null
+    },
+    "octava": {
+      "modalidad_contrato": null
+    }
+  },
+  "firma": {
+    "trabajadora": null,
+    "representante_empresa": null
+  }
+}
